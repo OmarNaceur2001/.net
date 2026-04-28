@@ -22,3 +22,18 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# .NET Core
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.doccache
+appsettings.Development.json
+
+# IDEs
+.vs/
+
+# OS
+Thumbs.db
+Desktop.ini
